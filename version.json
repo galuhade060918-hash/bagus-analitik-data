@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "versionCode": 6,
-  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.2.apk.b64",
-  "sha256": "ac11115232e56a90ea8405bd1ee0a7e0a926941cdfe612631e759adf173b77e8",
+  "version": "0.3.3",
+  "versionCode": 7,
+  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.3.apk.b64",
+  "sha256": "2db105c6743d85a22b3a79963644fe2717ee1e904f10e0eb966c06fb290835bc",
   "encoding": "base64",
-  "notes": "Sekarang aplikasi bisa update otomatis: banner muncul di Beranda bila ada versi baru, tinggal ketuk Unduh & Pasang."
+  "notes": "Logo asli semua channel sudah masuk dan data analitiknya dilengkapi"
 }
