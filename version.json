@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3",
-  "versionCode": 7,
-  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.3.apk.b64",
-  "sha256": "2db105c6743d85a22b3a79963644fe2717ee1e904f10e0eb966c06fb290835bc",
+  "version": "0.3.4",
+  "versionCode": 8,
+  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.4.apk.b64",
+  "sha256": "e0c754cd27661e55012bcaa9f30ae76a772ea81e67fe2ebd8930029918553ccf",
   "encoding": "base64",
-  "notes": "Logo asli semua channel sudah masuk dan data analitiknya dilengkapi"
+  "notes": "Tampilan detail channel seperti contoh GE: kartu periode, Realtime, konten teratas berthumbnail, Catatan Studio, logo semua channel"
 }
