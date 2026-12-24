@@ -1,8 +1,8 @@
 {
-  "version": "0.3.5",
-  "versionCode": 9,
-  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.5.apk.b64",
-  "sha256": "d6c22758bb7659c5df34d23951eecfc7659957bd50b34a77b68a2da71e904ad3",
+  "version": "0.3.6",
+  "versionCode": 10,
+  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.6.apk.b64",
+  "sha256": "56b899ad4d7bdcd8bdcdd760b9dbe39507d1f08acdce20cb800c47b254ce3755",
   "encoding": "base64",
-  "notes": "Angka resmi Studio Analytics 28 hari + realtime + sumber traffic semua channel otomatis sudah masuk, logo asli semua channel"
+  "notes": "Tab Konten: video sudah tayang terbaru di atas, label Shorts/Video panjang, status belum terupload"
 }
