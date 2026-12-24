@@ -1,8 +1,8 @@
 {
-  "version": "0.3.6",
-  "versionCode": 10,
-  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.6.apk.b64",
-  "sha256": "56b899ad4d7bdcd8bdcdd760b9dbe39507d1f08acdce20cb800c47b254ce3755",
+  "version": "0.3.7",
+  "versionCode": 11,
+  "url": "https://raw.githubusercontent.com/galuhade060918-hash/bagus-analitik-data/main/Analitik-Studio-Joe-Android-0.3.7.apk.b64",
+  "sha256": "507a77ddcfca2f5f23130252e8177f18bf015a933691d0d9c1bc80dbce5f8bd4",
   "encoding": "base64",
-  "notes": "Tab Konten: video sudah tayang terbaru di atas, label Shorts/Video panjang, status belum terupload"
+  "notes": "Tab Konten: Sudah tayang terbaru paling atas, lalu Terjadwal, lalu Belum terupload"
 }
